@@ -24,7 +24,7 @@ Embedded Hardware Engineer with experience in **PCB Design**, **Schematic Develo
 * Component Selection
 * PCB Layout Optimization
 * Custom Footprint
-* STM32/ ESP32-S3/ESP32-C3/ATMEGA328P-AU MCU board design
+* STM32L/STM32F/ ESP32-S3/ESP32-C3/ATMEGA328P-AU MCU board design
 * EPROM Memory Interface
 * GSM modem interface and layout
 * Grounding & Power Distribution
