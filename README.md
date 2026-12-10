@@ -28,14 +28,15 @@ Embedded Hardware Engineer with experience in **PCB Design**, **Schematic Develo
 * STM32L/STM32F/ ESP32-S3/ESP32-C3/ATMEGA328P-AU MCU board design
 * EPROM Memory Interface
 * GSM modem interface and layout
-* High speed multi mane differential pair routing
+* High speed multi lane differential pair routing
 * Grounding & Power Distribution
 * High-Speed Routing Basics
 * Boot and Programming Interfaces
 * GPIO / UART / SPI / I2C / RS485
-* USB 2.0 connection with ESD protection
+* USB 2.0 connection with ESD protection and controlled impedance 
 * HDMI routing with intra and inter pair matching 
 * Sensor integration (IMUs,vibration sensor,gas     sensor,Display,GPS modem,UV sensor,micro sd card          connector,PM sensor,Temp/hum sensor)
+* over voltage and under voltage protection in power supply with current limiting 
 * Board Bring-up
 * Hardware Debugging & Testing
 * Gerber File Generation and Technical Documentation 
